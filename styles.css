@@ -1,0 +1,125 @@
+/* styles.css by Aidan M */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0f172a; 
+    color: #e7eefc;
+  }
+  /* I chose a dark navy color for the background */
+  /* I specifically chose dark colors paired with light 
+  for contrast purposes */
+  
+  body.light {
+    background: #f5f7ff;  
+    color: #0b1220;
+  }
+  /*This i have setup to control a light and dark theme 
+  that completely changes the color of the webpage */
+  
+  .box {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 14px;
+  }
+  
+  header {
+    border-bottom: 1px solid #334155;
+    padding: 14px 0;
+  }
+  header nav {
+    margin: 10px 0;
+  }
+  header nav a {
+    color: inherit;
+    text-decoration: none;
+    margin-right: 10px;
+    padding: 6px 8px;
+    border: 1px solid transparent;
+  }
+  header nav a:hover {
+    border-color: #64748b;
+  }
+  #themeBtn { margin-top: 8px; padding: 6px 8px; }
+  
+  .hero { padding: 18px 0; }
+  
+  .btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 6px;
+    text-decoration: none;
+  }
+  .btn:hover { opacity: 0.9; }
+  .btn.outline {
+    background: transparent;
+    border: 1px solid #2563eb;
+    color: #245fde;
+  }
+  
+  section { padding: 20px 0; }
+  
+  .project-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 12px;
+  }
+  .project-list li article {
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 12px;
+    background: #090e19;
+  }
+  body.light .project-list li article {
+    background: rgb(255, 255, 255);
+    border-color: #c7d1dd;
+  }
+  .small { font-size: 0.95rem; opacity: 0.9; }
+  
+  .skill-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 8px;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+  .skill-list li {
+    border: 1px solid #334155;
+    padding: 10px;
+    border-radius: 6px;
+    background: #0b1220;
+  }
+  body.light .skill-list li { background: white; border-color: #cbd5e1; }
+  /* i built a simple type grid that is responsive */
+  
+  .contact {
+    display: grid;
+    gap: 10px;
+    max-width: 560px;
+  }
+  .contact input, .contact textarea {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    background: transparent;
+    color: inherit;
+  }
+  .top { margin-top: 18px; }
+  
+  footer {
+    border-top: 1px solid #334155;
+    padding: 14px 0;
+    text-align: center;
+    opacity: 0.9;
+  }
+
+
+  
+  

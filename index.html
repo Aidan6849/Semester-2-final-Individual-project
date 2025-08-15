@@ -1,0 +1,152 @@
+<!-- index.html BY Aidan Mundy
+SD 14, Semester 2 Final Sprint - Individual Project -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aidan's Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<!-- I have the website set to dark mode by default. -->
+<body class="dark" id="top">
+  <header>
+    <div class="box">
+      <h1>Aidan's Portfolio</h1>
+      <p>These are simple projects I built in class using HTML, CSS, and a bit of JavaScript.</p>
+
+      <!-- Here are the page links -->
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <!-- I have no resume to showcase anything related ir any CV to show
+        so i left a blank docs/resume.pdf spot so i can later add when i am ready -->
+        <a href="docs/resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </nav>
+
+      <!-- This button here i have set for toggling the light and dark mode!! -->
+      <button id="themeBtn">Toggle Light/Dark</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Top intro area -->
+    <section class="hero">
+      <div class="box">
+        <h2>Highlights</h2>
+        <p>
+          This page uses plain HTML and CSS. JavaScript is only used for the theme button, 
+          small form message and mostly the brains of my websire. 
+          The projects below are just a short list with links.
+        </p>
+        <a class="btn" href="#projects">See my projects</a>
+      </div>
+    </section>
+
+    <!-- This is my project section -->
+    <section id="projects">
+      <div class="box">
+        <h2>Projects</h2>
+        <ul class="project-list">
+          <li>
+            <article>
+              <h3>E-commerce (React)</h3>
+              <p class="small">Very basic store with products, a cart, and checkout using mock data.</p>
+              <p>
+                <!-- Links to projects externally. I have them left blank, when i decide to display 
+                 relevant work or projects i will then update this part.-->
+                <a class="btn" href="#" target="_blank" rel="noopener">Live</a>
+                <a class="btn outline" href="#" target="_blank" rel="noopener">Code</a>
+              </p>
+            </article>
+          </li>
+
+          <li>
+            <article>
+              <h3>To-Do App (JavaScript)</h3>
+              <p class="small">Add, complete, and delete tasks. Saves to Local Storage.</p>
+              <p>
+                <a class="btn" href="#" target="_blank" rel="noopener">Live</a>
+                <a class="btn outline" href="#" target="_blank" rel="noopener">Code</a>
+              </p>
+            </article>
+          </li>
+
+          <li>
+            <article>
+              <h3>CSS Layouts</h3>
+              <p class="small">A couple of responsive pages made with Flexbox and Grid.</p>
+              <p>
+                <a class="btn" href="#" target="_blank" rel="noopener">Live</a>
+                <a class="btn outline" href="#" target="_blank" rel="noopener">Code</a>
+              </p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Skills i have learned so far in school -->
+    <section id="skills">
+      <div class="box">
+        <h2>Skills</h2>
+        <ul class="skill-list">
+          <li>React (Router, Context)</li>
+          <li>JavaScript (DOM, fetch)</li>
+          <li>HTML5 (semantic tags)</li>
+          <li>CSS (Flexbox, Grid)</li>
+          <li>Git and GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact form, this is not real, you cannot enter any actual info. 
+     there will be a message displayed stating it is for demo only -->
+    <section id="contact">
+      <div class="box">
+        <h2>Contact</h2>
+
+        <!-- JS will stop you from entering info and throw a denial message. -->
+        <form id="contactForm" class="contact" novalidate>
+          <label>
+            Name
+            <input type="text" id="name" required>
+          </label>
+
+          <label>
+            Email
+            <input type="email" id="email" required>
+          </label>
+
+          <label>
+            Message
+            <textarea id="message" rows="4" required></textarea>
+          </label>
+
+          <button type="submit" class="btn">Send</button>
+          <!-- Thank you message comes from here -->
+          <p id="formMsg" class="small"></p>
+        </form>
+
+        <!-- Back to the top link, convenient instead of scrolling to the top each time,
+         i have it in purple -->
+        <p class="top"><a href="#top">Top of Page ↑</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="box">
+      <!-- I have JS to keep the year updated by it's self so i do not have to change it every yeay -->
+      <small>© <span id="year"></span> Aidan's Webpage</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
